@@ -1,0 +1,2 @@
+# cardscout-privacy
+eBay
